@@ -1,4 +1,4 @@
-# Elemental
+# Elemental Lowcode Development Platform
 
 A simple low(ish) code development platform.
 
