@@ -1,5 +1,3 @@
-# Elemental Lowcode Development Platform
-
 A simple low(ish) code development platform.
 
 **This is very much a work in progress at this point!**
