@@ -1,15 +1,13 @@
-[Back to Index](#/documentation)
-
 # Websites
 
 Websites allows you to build simple web applications.
 
 Each website is constructed of:
 
-* [Routes](#/documentation/websites--routes.md)
-* [Views](#/documentation/websites--views.md)
-* [Controllers](#/documentation/websites--controllers.md)
-* [Tags](#/documentation/websites--tags.md)
+* Routes
+* Views
+* Controllers
+* Tags
 
 The websites (or interface) runtime hosts each website on a path that equals the websites name.
 
@@ -18,8 +16,6 @@ Eg. if your website is called "blog" then it will be hosted on the interface run
 `http://localhost:8005/blog`
 
 The websites service is designed to allow for maximum template re-use and is designed to be server side first - allowing for progressive enhancement of your interface should you require it.
-
-[Back to Websites](#/documentation/websites.md)
 
 # Routes
 
@@ -39,10 +35,6 @@ Paths are used to match incoming HTTP requests and can be used to match dynamic 
 * `/posts/:id/comments`
 
 If a / path is not defined then your website will not host a page on its default route.
-
-[Continue to Views](#/documentation/websites--views.md)
-
-[Back to Websites](#/documentation/websites.md)
 
 # Views
 
@@ -313,10 +305,6 @@ module.exports = {
 
 ; shows a combination of using both a click based event and a form based submission to modify shared data - aswell as persisting this data within the users session.
 
-[Continue to Controllers](#/documentation/websites--controllers.md)
-
-[Back to Websites](#/documentation/websites.md)
-
 # Controllers
 
 Controllers allow you to define the data behind your view and allows you to handle click & form submission events.
@@ -399,10 +387,6 @@ module.exports = {
 ## Injectable Services
 
 TBC once security is completed across the system, this doesn't work correctly until that is completed.
-
-[Continue to Tags](#/documentation/websites--tags.md)
-
-[Back to Websites](#/documentation/websites.md)
 
 # Custom Tags
 
