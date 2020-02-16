@@ -1,5 +1,3 @@
-# Websites
-
 Websites allows you to build simple web applications.
 
 Each website is constructed of:
